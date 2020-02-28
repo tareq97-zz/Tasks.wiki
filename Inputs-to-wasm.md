@@ -177,5 +177,10 @@ emcc -s WASM=1 -s EXTRA_EXPORTED_RUNTIME_METHODS='["cwrap","ccall"]' 1_my_experi
 
 ###### The code also expects the input by asking the user to enter the position of the element to be removed from the list using the scanf command in "c". But when we run it in the browser a prompt box appears and we need to enter the position there 
 
-![Image of a program running in wasm without any input](https://github.com/tareq97/Tasks/blob/master/fuzzer/screenshot/postiontodelete.png)
+![Image of a program running in wasm without any input](https://github.com/tareq97/Tasks/blob/master/fuzzer/screenshot/postion.png)
+
+Note: In the image, you can see we have entered 2.; So in the next screenshot we can see that the position 2 element is deleted from the list.
+
+![Image of a program running in wasm without any input](https://github.com/tareq97/Tasks/blob/master/fuzzer/screenshot/deleteelementfromlist.png)
+
 
