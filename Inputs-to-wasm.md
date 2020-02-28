@@ -6,7 +6,7 @@
 python -c 'import SimpleHTTPServer; SimpleHTTPServer.test()'
 ```
 
-# Without inputs
+# WASM file which does need inputs
 
 Code used for without inputs: 100 doors example.
 
@@ -59,7 +59,7 @@ emcc -s WASM=1 -s EXTRA_EXPORTED_RUNTIME_METHODS='["cwrap","ccall"]' 1_my_experi
 ##### Image of program running in wasm without any input using example command shown above:
 ![Image of program running in wasm without any input](https://github.com/tareq97/Tasks/blob/master/fuzzer/screenshot/noinput_program.png)
 
-# With inputs 
+# WASM file which needs inputs 
 
 Code used for with inputs: Delete an element from the singly list
 
