@@ -55,7 +55,7 @@ emcc -s WASM=0,1 -s EXTRA_EXPORTED_RUNTIME_METHODS='["emscripten runtime method 
 ###### Example: 
 emcc -s WASM=1 -s EXTRA_EXPORTED_RUNTIME_METHODS='["cwrap","ccall"]' 1_my_experiments/noinput_100door/doors.c -s FORCE_FILESYSTEM=1 -s NO_EXIT_RUNTIME=1 -s -o 100doors.html
 ```
-Image of program running in wasm without any input:
+##### Image of program running in wasm without any input using example command shown above:
 ![Image of program running in wasm without any input](https://github.com/tareq97/Tasks/blob/master/fuzzer/screenshot/noinput_program.png)
 
 
