@@ -1,6 +1,6 @@
 Welcome to the Tasks wiki!
 
-#Without inputs
+# Without inputs
 
 Code used for without inputs: 100 doors example.
 
@@ -24,7 +24,7 @@ int main()
   return 0;
 }
 ```
-#With inputs 
+# With inputs 
 
 Code used for without inputs: Delete an element from the singly list using 
 
