@@ -24,6 +24,9 @@ int main()
   return 0;
 }
 ```
+### Command used to covert to wasm using Emscripten.
+
+
 # With inputs 
 
 Code used for without inputs: Delete an element from the singly list using 
