@@ -188,11 +188,9 @@ Note: In the image, you can see we have entered 2.; So in the next screenshot we
 
 Code used:
 
-'''
+```
 #include<stdio.h>
 #include <emscripten.h>
-
-
 void EMSCRIPTEN_KEEPALIVE leonardo(int a,int b,int step,int num){
 	
 	int i,temp;
@@ -212,7 +210,7 @@ void EMSCRIPTEN_KEEPALIVE leonardo(int a,int b,int step,int num){
 		}
 	}
 }
-'''
+```
 ![Image of a program running in wasm without any input](https://github.com/tareq97/Tasks/blob/master/fuzzer/screenshot/output_code.png)
 
 
