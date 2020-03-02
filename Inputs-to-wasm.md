@@ -61,6 +61,7 @@ emcc -s WASM=1 -s EXTRA_EXPORTED_RUNTIME_METHODS='["cwrap","ccall"]' 1_my_experi
 
 # WASM file which needs inputs 
 
+## Example 1:
 Code used for with inputs: Delete an element from the singly list
 
 ```
@@ -182,5 +183,37 @@ emcc -s WASM=1 -s EXTRA_EXPORTED_RUNTIME_METHODS='["cwrap","ccall"]' 1_my_experi
 Note: In the image, you can see we have entered 2.; So in the next screenshot we can see that the position 2 element is deleted from the list.
 
 ![Image of a program running in wasm without any input](https://github.com/tareq97/Tasks/blob/master/fuzzer/screenshot/deleteelementfromlist.png)
+
+## Example 2: Leonardo numbers
+
+Code used:
+
+'''
+#include<stdio.h>
+#include <emscripten.h>
+
+
+void EMSCRIPTEN_KEEPALIVE leonardo(int a,int b,int step,int num){
+	
+	int i,temp;
+	
+	printf("First 25 Leonardo numbers : \n");
+	
+	for(i=1;i<=num;i++){
+		if(i==1)
+			printf(" %d",a);
+		else if(i==2)
+			printf(" %d",b);
+		else{
+			printf(" %d",a+b+step);
+			temp = a;
+			a = b;
+			b = temp+b+step;
+		}
+	}
+}
+'''
+![Image of a program running in wasm without any input](https://github.com/tareq97/Tasks/blob/master/fuzzer/screenshot/output_code.png)
+
 
 
