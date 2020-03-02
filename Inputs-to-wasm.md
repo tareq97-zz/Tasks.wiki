@@ -39,7 +39,7 @@ sudo apt-get update -y
 ```
 sudo apt-get install -y emscripten
 ```
-###### Before running any emcc command below command should be run or atleast the last one.
+###### Before running any emcc command below command should be run or atleast the last command should be run first.
 ```
 ./emsdk install latest
 
