@@ -39,7 +39,7 @@ sudo apt-get update -y
 ```
 sudo apt-get install -y emscripten
 ```
-###### Before running any emcc command below command should be run or atleast the last command should be run first.
+###### Before running any emcc command below command should be run or at least the last command should be run first.
 ```
 ./emsdk install latest
 
@@ -164,6 +164,14 @@ int main(int argC,char* argV[])
 	}
 	return 0;
 }
+
+Output: 
+$\rosettaCode>linkedList.exe 1 2 3
+List contains following elements :
+1 2 3
+Enter position of element to be removed (1-3) : 2
+List contains following elements :
+1 3
 ```
 
 ### Command used to covert to wasm using Emscripten.
@@ -180,11 +188,14 @@ emcc -s WASM=1 -s EXTRA_EXPORTED_RUNTIME_METHODS='["cwrap","ccall"]' 1_my_experi
 
 ![Image of a program running in wasm without any input](https://github.com/tareq97/Tasks/blob/master/fuzzer/screenshot/postion.png)
 
-Note: In the image, you can see we have entered 2.; So in the next screenshot we can see that the position 2 element is deleted from the list.
+Note: In the image, you can see we have entered 2.; So in the next screenshot we can see that the position 2 elements is deleted from the list.
 
 ![Image of a program running in wasm without any input](https://github.com/tareq97/Tasks/blob/master/fuzzer/screenshot/deleteelementfromlist.png)
 
 ## Example 2: Leonardo numbers
+```
+L(n) =      2  *  Fib(n+1)   -  1
+```
 
 Code used:
 
@@ -210,6 +221,25 @@ void EMSCRIPTEN_KEEPALIVE leonardo(int a,int b,int step,int num){
 		}
 	}
 }
+
+int main()
+{
+	int a,b,step;
+	
+	printf("Enter first two Leonardo numbers and increment step : ");
+	
+	scanf("%d%d%d",&a,&b,&step);
+	
+	leonardo(a,b,step,25);
+	
+	return 0;
+}
+
+Output:
+Enter first two Leonardo numbers and increment step : 1 1 1
+First 25 Leonardo numbers :
+ 1 1 3 5 9 15 25 41 67 109 177 287 465 753 1219 1973 3193 5167 8361 13529 21891 35421 57313 92735 150049
+
 ```
 ###### Command Used
 ```
@@ -254,6 +284,10 @@ int main( void ) {
    printf( "The arithmetic-geometric mean is %lf\n", agm(x, y) );
    return 0;
 }
+
+Output:
+Enter two numbers: 1.0 2.0
+The arithmetic-geometric mean is 1.456791
 ```
 Command Used:
 ```
