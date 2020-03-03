@@ -212,16 +212,11 @@ void EMSCRIPTEN_KEEPALIVE leonardo(int a,int b,int step,int num){
 }
 
 ###### Command Used
-
+```
+emcc -s WASM=1 -s EXTRA_EXPORTED_RUNTIME_METHODS='["cwrap","ccall"]' 1_my_experiments/withinputs_LN/Leonardo_numbers.c -s FORCE_FILESYSTEM=1 -s EXIT_RUNTIME=1 -o ln.html
 ```
 
-```
-emcc -s WASM=1 -s EXTRA_EXPORTED_RUNTIME_METHODS='["cwrap","ccall"]' 1_my_experiments/withinput_linkedlist/linkelist.c -s FORCE_FILESYSTEM=1 -s NO_EXIT_RUNTIME=1 -o singlylist.html
-```
-```
-
-```
-![Image of a program running in wasm without any input](https://github.com/tareq97/Tasks/blob/master/fuzzer/screenshot/output_code.png)
+![Image of a program running in wasm without any input](https://github.com/tareq97/Tasks/blob/master/fuzzer/screenshot/leonardo.png)
 
 ## Example 3: Arithmetic geometric mean
 
