@@ -216,6 +216,11 @@ void EMSCRIPTEN_KEEPALIVE leonardo(int a,int b,int step,int num){
 emcc -s WASM=1 -s EXTRA_EXPORTED_RUNTIME_METHODS='["cwrap","ccall"]' 1_my_experiments/withinputs_LN/Leonardo_numbers.c -s FORCE_FILESYSTEM=1 -s EXIT_RUNTIME=1 -o ln.html
 ```
 
+#### Wrapping a function with cwrap : cwrap accepts three parameters and returns a Javascript function:
+    * The name of the function to be wrapped
+    * The return type of the function
+    * An array with the types of the parameters of the function (which can be omitted if the function has no parameter)
+
 ![Image of a program running in wasm without any input](https://github.com/tareq97/Tasks/blob/master/fuzzer/screenshot/leonardo.png)
 
 ## Example 3: Arithmetic geometric mean
