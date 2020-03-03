@@ -262,6 +262,6 @@ int main( void ) {
 ```
 Command Used:
 ```
-emcc -s WASM=1 -s -s EXPORTED_FUNCTIONS='["_main","_agm"]' -s EXTRA_EXPORTED_RUNTIME_METHODS='["cwrap","ccall"]' 1_my_experiments/withinputs_Arithmetic/Arithmetic-geometric_mean.c -s FORCE_FILESYSTEM=1 -s NO_EXIT_RUNTIME=1 -s ALLOW_MEMORY_GROWTH=1 -o agm.html
+emcc -s WASM=1 -s EXPORTED_FUNCTIONS='["_main","_agm"]' -s EXTRA_EXPORTED_RUNTIME_METHODS='["cwrap","ccall"]' 1_my_experiments/withinputs_Arithmetic/Arithmetic-geometric_mean.c -s FORCE_FILESYSTEM=1 -s NO_EXIT_RUNTIME=1 -s ALLOW_MEMORY_GROWTH=1 -o agm.html
 ```
 ![Image of a program running in wasm without any input](https://github.com/tareq97/Tasks/blob/master/fuzzer/screenshot/agm.png)
