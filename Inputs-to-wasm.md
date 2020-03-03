@@ -210,8 +210,58 @@ void EMSCRIPTEN_KEEPALIVE leonardo(int a,int b,int step,int num){
 		}
 	}
 }
+
+###### Command Used
+
+```
+
+```
+emcc -s WASM=1 -s EXTRA_EXPORTED_RUNTIME_METHODS='["cwrap","ccall"]' 1_my_experiments/withinput_linkedlist/linkelist.c -s FORCE_FILESYSTEM=1 -s NO_EXIT_RUNTIME=1 -o singlylist.html
+```
+```
+
 ```
 ![Image of a program running in wasm without any input](https://github.com/tareq97/Tasks/blob/master/fuzzer/screenshot/output_code.png)
 
+## Example 3: Arithmetic geometric mean
 
+Code used:
+```
+#include<math.h>
+#include<stdio.h>
+#include<stdlib.h>
 
+double agm( double a, double g ) {
+   /* arithmetic-geometric mean */
+   double iota = 1.0E-16;
+   double a1, g1;
+   
+   if( a*g < 0.0 ) {
+      printf( "arithmetic-geometric mean undefined when x*y<0\n" );
+      exit(1);
+   }
+
+   while( fabs(a-g)>iota ) {
+      a1 = (a + g) / 2.0;
+      g1 = sqrt(a * g);
+
+      a = a1;
+      g = g1;
+   }
+   
+   return a;
+}
+
+int main( void ) {
+   double x, y;
+   printf( "Enter two numbers: " );
+   scanf( "%lf%lf", &x, &y );
+   printf( "The arithmetic-geometric mean is %lf\n", agm(x, y) );
+   return 0;
+}
+```
+Command Used:
+```
+emcc -s WASM=1 -s -s EXPORTED_FUNCTIONS='["_main","_agm"]' -s EXTRA_EXPORTED_RUNTIME_METHODS='["cwrap","ccall"]' 1_my_experiments/withinputs_Arithmetic/Arithmetic-geometric_mean.c -s FORCE_FILESYSTEM=1 -s NO_EXIT_RUNTIME=1 -s ALLOW_MEMORY_GROWTH=1 -o agm.html
+```
+![Image of a program running in wasm without any input](https://github.com/tareq97/Tasks/blob/master/fuzzer/screenshot/agm.png)
