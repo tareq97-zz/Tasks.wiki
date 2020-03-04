@@ -62,6 +62,7 @@ emcc -s WASM=1 -s EXTRA_EXPORTED_RUNTIME_METHODS='["cwrap","ccall"]' 1_my_experi
 * [Output Html](https://github.com/tareq97/Tasks/blob/master/fuzzer/generated_html_js_wasm/100doors.html)
 * [Javascript glue code](https://github.com/tareq97/Tasks/blob/master/fuzzer/generated_html_js_wasm/100doors.js)
 * [Compiled C code in form of wasm](https://github.com/tareq97/Tasks/blob/master/fuzzer/generated_html_js_wasm/100doors.wasm)
+* [Code in node to call the main functions using the glue code javascript](https://github.com/tareq97/Tasks/blob/master/fuzzer/generated_html_js_wasm/analyze_100doors.js)
 
 ##### Image of the program running in wasm without any input using example command shown above:
 ![Image of the program running in wasm without any input](https://github.com/tareq97/Tasks/blob/master/fuzzer/screenshot/noinput_program.png)
