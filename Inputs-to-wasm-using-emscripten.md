@@ -24,7 +24,7 @@ sudo apt-get install -y emscripten
 source ./emsdk_env.sh
 ```
 
-## Example 2: Leonardo numbers
+## Example: Leonardo numbers
 ```
 L(n) =      2  *  Fib(n+1)   -  1
 ```
