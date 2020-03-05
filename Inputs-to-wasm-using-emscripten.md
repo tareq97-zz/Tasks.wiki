@@ -110,4 +110,7 @@ Module['onRuntimeInitialized'] = function() {
 Command to run : node <file.js name>
 ](https://github.com/tareq97/Tasks/blob/master/fuzzer/example/analyze.js)
 
-![Image of a program running in wasm without any input](https://github.com/tareq97/Tasks/blob/master/fuzzer/example/leonardo1.png)
+
+![Image of a program running in wasm in nodejs](https://github.com/tareq97/Tasks/blob/master/fuzzer/example/lenoardo2.png)
+
+![Image of a program running in wasm without any input in HTML](https://github.com/tareq97/Tasks/blob/master/fuzzer/example/leonardo1.png)
