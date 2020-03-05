@@ -14,7 +14,7 @@ tareq@tareq-Lenovo-Z50-70:~/emsdk$ emcc -s WASM=1 -s EXTRA_EXPORTED_RUNTIME_METH
 # Steps to use the code
 * [Download all the files from the folder. It contains the code for C code with no main function](https://github.com/tareq97/Tasks/tree/master/fuzzer/Issue/with_nomain)
 * [Download all the files from the folder. It contains the code for C code with the main function](https://github.com/tareq97/Tasks/tree/master/fuzzer/Issue/withmain)
-* Execute analyze.js in both folders with command **"node analyze.js"** while being in the same folder and the difference between two will be visible. Both should work in the same way because I am calling only "leonardo" function in both the cases but they are working indifferent to each other.
+* Execute analyze.js in both folders with command **"node analyze.js"** while being in the respective folders and the difference between two will be visible. Both should work in the same way because I am calling only "leonardo" function in both the cases but they are working indifferent to each other.
 
 
 
