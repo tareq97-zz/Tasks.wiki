@@ -1,5 +1,7 @@
 # Learning how Export and imports work between WASM and JS
 
+ Import gives input from javascript to web assembly
+ Export is used to return the result from WebAssembly, of executed code which is imported from js. 
  Exports and Imports have them literal meaning:
  Imports: Represents the functions which are given access by JS to run in WebAssembly.
  Exports: Represents the functions which are given access by WASM to run in JS.
