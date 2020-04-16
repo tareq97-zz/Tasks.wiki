@@ -1,3 +1,22 @@
+# Bitmap in AFL 
+Bitmap is a data structure which stores the coverage information of fuzzing. The bitmap size
+of AFL is 64 Kilobytes. A byte in the bitmap indicates an edge, which connects two or more basic
+blocks of the target program. The eight bits in a byte describe how many times this edge is covered.
+We use a tuple to express an edge; for example, if there are basic blocks A and B, then a tuple (A, B)
+means an edge from previous basic block A to the current basic block B. If a test case covers a new
+edge, the bitmap will record this changed coverage information by updating the corresponding byte.
+A mechanism to index the bitmap is shown as Equation (1). By simply reading the bitmap, AFL knows
+whether an edge is newly covered and decides to store or discard a test case [5].
+( A ⊕ B ) %BITMAP_SIZE
+(1)
+Moreover, AFL runs deterministic mutations and nondeterministic mutations. Deterministic
+mutation strategies produce test cases and small differences between the non-crashing and crashing
+inputs [19]. Nondeterministic mutation strategies can make fuzzing achieve high coverage rapidly by
+random combining deterministic strategies. Roving [13] relies on the nondeterminism of AFL to cover
+more edges faster. However, for fuzzing a target program in which the input files are in a complex
+format, random mutations will destroy the format of files. Therefore, utilizing appropriate strategies
+to fuzz different programs is necessary.
+
 # debug.h
 Defined methods in debug.h
 SAYF - printf depends on MESSAGES_TO_STDOUT if yes then printf else fprintf
