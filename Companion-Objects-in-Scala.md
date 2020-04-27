@@ -1,0 +1,1 @@
+[Scala Tutorial - Companion Objects](https://www.youtube.com/watch?v=eDIvtlV-D7w)
