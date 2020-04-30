@@ -1,3 +1,5 @@
+Important Scala links [Scala Important blog by kubuszok](https://kubuszok.com/)
+
 # Implicits 
 
 [Don't Fear the Implicits: Everything You Need to Know About Typeclasses by Daniel Westheide](https://www.youtube.com/watch?v=1e9tcymPl7w&t=13s)
