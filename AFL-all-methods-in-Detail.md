@@ -108,3 +108,12 @@ Method Arguments (u32 timeout)
 @sync_fuzzers
 @trim_case
 @common_fuzz_stuff
+
+
+afl-fuzz.c
+Methods present:
+get_libradamsa_path
+usage
+stricmp
+main
+
